@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "title": "Mathesh M — Aspiring Embedded Systems Engineer",
+    "description": "Portfolio of a final-year Electronics and Communication Engineering student interested in embedded systems, IoT, robotics and hardware development.",
+    "updatedAt": "2026-12-03"
+  },
+  "profile": {
+    "name": "Mathesh M",
+    "headline": "Aspiring Embedded Systems & IoT Engineer",
+    "summary": "I am a final-year Electronics and Communication Engineering student passionate about embedded systems, microcontrollers, IoT and hardware development. I enjoy designing and developing practical solutions using ESP32, Arduino and sensor-based systems. My project experience includes robotics, wireless monitoring systems, antenna design and optical biosensors. I am continuously developing my technical skills and looking for an entry-level opportunity where I can contribute, learn and grow as an embedded systems engineer.",
+    "location": "Trichy, Tamilnadu",
+    "email": "matheshm5678@gmail.com",
+    "github": "https://github.com/Mathesh56",
+    "linkedin": "https://www.linkedin.com/in/mathesh-m-4b99952a2?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "resumeUrl": "assets/resume.pdf"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Engineering - Electronics and Communication Engineering",
+      "institution": "K. Ramakrishnan College of Technology",
+      "location": "Trichy, Tamil Nadu",
+      "period": "2023 — 2027",
+      "cgpa": "7.04"
+    }
+  ],
+  "skills": {
+    "Programming Languages": [
+      "C",
+      "Python",
+      "Embedded C",
+      "Basic Java"
+    ],
+    "Microcontrollers & Embedded Systems": [
+      "ESP32",
+      "ESP32-CAM",
+      "Arduino Uno",
+      "GPIO Interfacing",
+      "UART",
+      "I2C",
+      "SPI",
+      "Sensor Interfacing"
+    ],
+    "IoT & Development": [
+      "Wi-Fi Communication",
+      "Bluetooth Communication",
+      "GPS Integration",
+      "Flask",
+      "HTTP Communication",
+      "IoT-Based Monitoring Systems"
+    ],
+    "Hardware & Tools": [
+      "Arduino IDE",
+      "PyCharm",
+      "COMSOL Multiphysics",
+      "CST Studio Suite",
+      "Basic Circuit Design",
+      "Hardware Debugging",
+      "Microcontroller Interfacing"
+    ],
+    "Areas of Interest": [
+      "Embedded Systems",
+      "Internet of Things",
+      "Robotics",
+      "Wireless Communication",
+      "Antenna Design",
+      "Edge AI"
+    ]
+  },
+  "experience": [],
+  "projects": [
+    {
+      "slug": "crop-disease-detection",
+      "title": "IoT-Based Plant Disease Detection System",
+      "summary": "An ESP32-CAM-based system for capturing plant images and identifying possible plant diseases using machine learning.",
+      "description": "Developed an IoT-based plant disease recognition system using ESP32-CAM and Python. The camera captures plant images and transfers them to a local Flask server running on a laptop, where a trained deep learning model processes the images and predicts the disease category. The system provides an affordable approach to automated plant disease identification.",
+      "techStack": [
+        "ESP32-CAM",
+        "Python",
+        "Flask",
+        "TensorFlow",
+        "OpenCV",
+        "IoT"
+      ],
+      "image": "assets/projects/crop-disease.svg",
+      "featured": true,
+      "year": "2026",
+      "highlights": [
+        "Implemented image acquisition using ESP32-CAM.",
+        "Developed a Python Flask server for image reception and processing.",
+        "Integrated a trained deep learning model for plant disease classification.",
+        "Designed the system for local network-based operation."
+      ],
+      "github": "",
+      "live": ""
+    },
+    {
+      "slug": "self-balancing-robot",
+      "title": "Self-Balancing Robot",
+      "summary": "A two-wheel self-balancing robot using Arduino, MPU6050 and a motor driver with PID-based control.",
+      "description": "Designed and developed a two-wheel self-balancing robot using Arduino Uno, MPU6050 accelerometer and gyroscope, L298N motor driver and DC geared motors. The system reads the robot's tilt angle using the MPU6050 and applies PID control to adjust motor speed and direction, maintaining balance through continuous feedback.",
+      "techStack": [
+        "Arduino Uno",
+        "Embedded C",
+        "MPU6050",
+        "L298N",
+        "DC Motors",
+        "PID Control"
+      ],
+      "image": "assets/projects/self-balancing-robot.svg",
+      "featured": true,
+      "year": "2025",
+      "highlights": [
+        "Integrated MPU6050 for tilt and orientation measurement.",
+        "Implemented PID-based balancing control.",
+        "Controlled two DC motors using the L298N motor driver.",
+        "Developed a real-time feedback control system."
+      ],
+      "github": "",
+      "live": ""
+    },
+    {
+      "slug": "four-arm-sinuous-antenna",
+      "title": "Wideband Four-Arm Sinuous Antenna",
+      "summary": "Designed and simulated a four-arm sinuous antenna for wideband satellite communication applications.",
+      "description": "Worked on the design and simulation of a frequency-independent four-arm sinuous antenna intended for satellite communication. The project focuses on wideband antenna characteristics, symmetrical geometry, electromagnetic performance and radiation behavior. CST Studio Suite was used for antenna modelling and simulation.",
+      "techStack": [
+        "CST Studio Suite",
+        "Antenna Design",
+        "Electromagnetic Simulation",
+        "RF Engineering",
+        "Satellite Communication"
+      ],
+      "image": "assets/projects/sinuous-antenna.svg",
+      "featured": true,
+      "year": "2026",
+      "highlights": [
+        "Designed a four-arm sinuous antenna structure.",
+        "Studied frequency-independent antenna characteristics.",
+        "Performed electromagnetic simulation using CST Studio Suite.",
+        "Explored wideband antenna applications in satellite communication."
+      ],
+      "github": "",
+      "live": ""
+    },
+    {
+      "slug": "pcf-spr-biosensor",
+      "title": "Multi-Ring D-Shaped PCF-SPR Biosensor",
+      "summary": "A photonic crystal fibre biosensor designed for potential waterborne pathogen detection using surface plasmon resonance.",
+      "description": "Working on the numerical design and analysis of a Multi-Ring D-Shaped Photonic Crystal Fibre biosensor using Surface Plasmon Resonance. The structure incorporates multiple air-hole rings, a D-shaped sensing region and a thin gold plasmonic layer. COMSOL Multiphysics is used for finite element method simulations to investigate effective refractive index, electric field distribution, confinement loss and wavelength sensitivity for potential bacterial detection applications.",
+      "techStack": [
+        "COMSOL Multiphysics",
+        "Photonic Crystal Fibre",
+        "Surface Plasmon Resonance",
+        "Finite Element Method",
+        "Optical Biosensing",
+        "Numerical Simulation"
+      ],
+      "image": "assets/projects/pcf-spr.svg",
+      "featured": false,
+      "year": "2025",
+      "highlights": [
+        "Designed a multi-ring D-shaped photonic crystal fibre structure.",
+        "Integrated a gold layer for surface plasmon resonance.",
+        "Performed FEM-based numerical simulations using COMSOL.",
+        "Analysed effective refractive index and confinement loss.",
+        "Investigated wavelength sensitivity for bacterial detection."
+      ],
+      "github": "",
+      "live": ""
+    }
+  ],
+  "certifications": [],
+  "achievements": [],
+  "careerObjective": "Seeking an entry-level opportunity in Embedded Systems, Firmware Development, IoT or Electronics Engineering where I can apply my knowledge of C programming, microcontrollers, hardware interfacing and practical project development while learning from industry professionals."
+}

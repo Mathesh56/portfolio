@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arjun Mehta — Embedded Systems &amp; Edge AI Engineer</title>
+  <meta name="description" content="Portfolio of an embedded systems engineer working on firmware, edge AI and hardware bring-up." />
+  <meta name="color-scheme" content="light" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span data-profile-name>Portfolio</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+        <a href="index.html" class="is-active" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero ------------------------------------------------------------------>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Hello — I'm</p>
+        <h1 data-profile-name>Loading…</h1>
+        <p class="headline" data-profile-headline></p>
+        <p class="summary" data-profile-summary>
+          Loading the portfolio. If this message stays, open the site with a local
+          server — browsers block <code>fetch()</code> on <code>file://</code> pages.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="projects.html">View Projects</a>
+          <a class="btn btn-ghost" data-profile-resume href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+          <a class="btn btn-ghost" href="#contact">Contact</a>
+        </div>
+
+        <dl class="quick-facts">
+          <div>
+            <dt>Location</dt>
+            <dd data-profile-location>—</dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a data-profile-email href="mailto:">—</a></dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Firmware · Edge AI · Hardware bring-up</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Featured projects ---------------------------------------------------->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured projects</h2>
+          <a class="link-more" href="projects.html">All projects →</a>
+        </div>
+        <div class="card-grid" data-featured-projects aria-busy="true"></div>
+      </div>
+    </section>
+
+    <!-- Skills --------------------------------------------------------------->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid" data-skills></div>
+      </div>
+    </section>
+
+    <!-- Experience ----------------------------------------------------------->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2>Experience</h2>
+        <ol class="timeline" data-experience></ol>
+      </div>
+    </section>
+
+    <!-- Contact -------------------------------------------------------------->
+    <section class="section section-alt" id="contact">
+      <div class="container contact">
+        <h2>Contact</h2>
+        <p>
+          Open to firmware and edge-AI roles. Email is the fastest way to reach me;
+          code and work history are on GitHub and LinkedIn.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" data-profile-email href="mailto:">Email me</a>
+          <a class="btn btn-ghost" data-profile-github href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" data-profile-linkedin href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-current-year>2026</span> <span data-profile-name>Portfolio</span>. Built with plain HTML, CSS and JavaScript.</p>
+      <p class="footer-meta">Last content update: <span data-updated-at>—</span></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
